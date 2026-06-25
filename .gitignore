@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local data
+.data/
+
+# temp scripts
+debug.js
+download.js
+
+# agents
+.agents/
